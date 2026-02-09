@@ -1,0 +1,156 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "daily_paper",
+      "value": "日报"
+    },
+    {
+      "name": "discover",
+      "value": "发现"
+    },
+    {
+      "name": "hot",
+      "value": "热门"
+    },
+    {
+      "name": "mime",
+      "value": "我的"
+    },
+    {
+      "name": "loading",
+      "value": "加载中..."
+    },
+    {
+      "name": "no_more_data",
+      "value": "没有更多数据了"
+    },
+    {
+      "name": "follow",
+      "value": "关注"
+    },
+    {
+      "name": "category",
+      "value": "分类"
+    },
+    {
+      "name": "topic",
+      "value": "专题"
+    },
+    {
+      "name": "news",
+      "value": "咨询"
+    },
+    {
+      "name": "recommend",
+      "value": "推荐"
+    },
+    {
+      "name": "add_follow",
+      "value": "+关注"
+    },
+    {
+      "name": "collect",
+      "value": "收藏"
+    },
+    {
+      "name": "comment",
+      "value": "评论"
+    },
+    {
+      "name": "my_message",
+      "value": "我的消息"
+    },
+    {
+      "name": "my_record",
+      "value": "我的记录"
+    },
+    {
+      "name": "my_cache",
+      "value": "我的缓存"
+    },
+    {
+      "name": "watch_history",
+      "value": "观看记录"
+    },
+    {
+      "name": "feedback",
+      "value": "意见反馈"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "intelligent_chat",
+      "value": "AI对话"
+    },
+    {
+      "name": "intelligent_writing",
+      "value": "AI写作"
+    },
+    {
+      "name": "intelligent_drawing",
+      "value": "AI画图"
+    },
+    {
+      "name": "intelligent_video",
+      "value": "AI生视频"
+    },
+    {
+      "name": "send",
+      "value": "发送"
+    },
+    {
+      "name": "input_article_topic",
+      "value": "输入文章的主题"
+    },
+    {
+      "name": "input_image_topic",
+      "value": "输入图片的主题"
+    },
+    {
+      "name": "input_video_topic",
+      "value": "输入视频的主题"
+    },
+    {
+      "name": "article_type",
+      "value": "类型："
+    },
+    {
+      "name": "word_count",
+      "value": "字数："
+    },
+    {
+      "name": "image_size",
+      "value": "尺寸："
+    },
+    {
+      "name": "video_size",
+      "value": "分辨率："
+    },
+    {
+      "name": "permission_reason_read_imagevideo",
+      "value": "需要访问您的相册以选择图片"
+    },
+    {
+      "name": "permission_reason_write_imagevideo",
+      "value": "需要保存图片到您的相册"
+    },
+    {
+      "name": "permission_reason_camera",
+      "value": "需要使用相机拍摄照片"
+    }
+  ]
+}

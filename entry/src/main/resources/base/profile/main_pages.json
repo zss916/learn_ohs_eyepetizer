@@ -1,0 +1,14 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/NewsDetailPage",
+    "pages/VideoDetailPage",
+    "pages/WatchHistoryPage",
+    "pages/CategoryDetailPage",
+    "pages/TopicDetailPage",
+    "pages/IntelligentChatPage",
+    "pages/IntelligentWritingPage",
+    "pages/IntelligentDrawingPage",
+    "pages/IntelligentVideoPage"
+  ]
+}
